@@ -25,5 +25,9 @@ After Effects Script
 <img width="279" height="262" alt="gui" src="https://github.com/user-attachments/assets/7b716219-d302-41b3-b872-fd51cde57c61" />
 
 Enjoy!
+
+
 Works on Windows
+
+
 Untested on macOS
