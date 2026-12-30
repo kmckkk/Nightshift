@@ -15,13 +15,15 @@ After Effects Script
 `C:\Program Files\Adobe\Adobe After Effects [Version]\Support Files\Scripts\ScriptUI Panels`
 
 **macOS**
-`/Applications/Adobe After Effects [Version]/Scripts/ScriptUI Panels`
+`/Applications/Adobe After Effects [Version]/Scripts/ScriptUI Panels` 
 
-4. Open/Restart After Effects.
-5. Go to **Window → Nightshift.jsx**.
-6. Dock the panel wherever you like.
+3. Open/Restart After Effects.
+4. Go to **Window → Nightshift.jsx**.
+5. Dock the panel wherever you like.
 
 
 <img width="279" height="262" alt="gui" src="https://github.com/user-attachments/assets/7b716219-d302-41b3-b872-fd51cde57c61" />
 
 Enjoy!
+Works on Windows
+Untested on macOS
